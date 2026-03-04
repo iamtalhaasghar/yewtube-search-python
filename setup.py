@@ -4,15 +4,15 @@ with open("README.md", "r") as fh:
     long_description = fh.read()
 
 setuptools.setup(
-    name="youtube-search-python",
-    version="1.6.6",
-    author="Hitesh Kumar Saini",
+    name="yewtube-search-python",
+    version="1.6.7",
+    author="Talha Asghar",
     license='MIT',
-    author_email="saini123hitesh@gmail.com",
+    author_email="hi@talhaasghar.dev",
     description="Search for YouTube videos, channels & playlists & get video information using link WITHOUT YouTube Data API v3",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/alexmercerind/youtube-search-python",
+    url="https://github.com/iamtalhaasghar/youtube-search-python",
     packages=setuptools.find_packages(),
     include_package_data=True,
     zip_safe=False,
