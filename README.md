@@ -8,7 +8,7 @@
 ## Installing
 
 ```bash
-pip3 install youtube-search-python
+pip3 install yewtube-search-python
 ```
 
 ## Sync
