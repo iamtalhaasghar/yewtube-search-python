@@ -29,7 +29,7 @@ class ComponentHandler:
             },
         }
         component['link'] = 'https://www.youtube.com/watch?v=' + component['id']
-        component['channel']['link'] = 'https://www.youtube.com/channel/' + component['channel']['id']
+        component['channel']['link'] = 'https://www.youtube.com/channel/' + str(component['channel']['id'])
         component['shelfTitle'] = shelfTitle
         return component
 
